@@ -1,0 +1,11 @@
+{
+  "GPS_information": {
+    "GPSLatitudeRef": "N",
+    "GPSLongitudeRef": "E",
+    "GPSAltitudeRef": "0",
+    "GPSLatitude": 39.9087,
+    "GPSLongitude": 116.3975,
+    "GPSAltitude": "50.0"
+  },
+  "date_information": "2023:01:01 12:00:00"
+}
